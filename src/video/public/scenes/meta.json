@@ -1,0 +1,84 @@
+{
+ "01": {
+  "upscale": "realesrgan-x4plus-anime",
+  "w": 1882,
+  "h": 3344,
+  "parallax": true,
+  "fgBox": [
+   0,
+   105,
+   1881,
+   3343
+  ]
+ },
+ "08": {
+  "upscale": "realesrgan-x4plus-anime",
+  "w": 1882,
+  "h": 3344,
+  "parallax": false,
+  "screen": {
+   "corners": [
+    [
+     537.280029296875,
+     910.0
+    ],
+    [
+     1203.0,
+     910.0
+    ],
+    [
+     1203.0,
+     2220.139892578125
+    ],
+    [
+     539.3900146484375,
+     2224.929931640625
+    ]
+   ],
+   "radius": 74.0
+  }
+ },
+ "03": {
+  "upscale": "realesrgan-x4plus-anime",
+  "w": 1882,
+  "h": 3344,
+  "parallax": false,
+  "papers": true
+ },
+ "05": {
+  "upscale": "realesrgan-x4plus-anime",
+  "w": 1882,
+  "h": 3344,
+  "parallax": true,
+  "fgBox": [
+   373,
+   529,
+   1554,
+   2907
+  ]
+ },
+ "07": {
+  "upscale": "realesrgan-x4plus-anime",
+  "w": 1882,
+  "h": 3344,
+  "parallax": true,
+  "fgBox": [
+   0,
+   203,
+   1881,
+   3343
+  ]
+ },
+ "02": {
+  "upscale": "realesrgan-x4plus-anime",
+  "w": 1882,
+  "h": 3344,
+  "parallax": true,
+  "fgBox": [
+   0,
+   419,
+   1881,
+   3343
+  ]
+ }
+}

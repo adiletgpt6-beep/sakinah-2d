@@ -16,3 +16,14 @@ out/v2/stems/
 out/v2/qa/*.mp4
 out/v3/stems/
 out/v3/qa/
+
+# --- 20-секундный тестовый ролик (src/video) ---
+src/video/node_modules/
+src/video/public/fonts/
+src/video/public/rec/
+src/video/public/sfx/
+src/video/public/brand/
+src/video/public/music/
+build/
+out/*.mp4
+out/**/*.png
