@@ -10,7 +10,8 @@
 |---|---|
 | `assets/scenes/` | исходные иллюстрации 941×1672 (из `Sakinah-2D-Scenes.zip`) |
 | `assets/recordings/invite-8s.mp4` | запись экрана приглашения S1 (390×844 @3x → 1170×2532, 30 fps, 8 с) |
-| `assets/sfx/` | синтезированные звуки: вибрация, whoosh, «динь», общая SFX-дорожка |
+| `assets/sfx/` | синтезированные звуки: вибрация, whoosh, «динь», общая SFX-дорожка; `vo-track.wav` — дорожка озвучки |
+| `assets/vo/` | реплики озвучки ElevenLabs (eleven_v4), по одной на сцену |
 | `assets/brand/` | логотип sakinah.day (с сайта sakinah-day.vercel.app) |
 | `src/prep/prepare_scenes.py` | апскейл x2, вырезка персонажа (rembg), дорисовка фона (OpenCV inpaint), поиск экрана телефона |
 | `src/record/` | запись приглашения через Playwright и сборка ровных 30 fps |
@@ -35,14 +36,30 @@ python3 src/prep/prepare_scenes.py --x4dir build/x4
 node src/record/record-invite.mjs "https://sakinah-s1.vercel.app/?lang=ky" build/rec
 python3 src/record/assemble.py build/rec assets/recordings/invite-8s.mp4
 
-# 3. звуки
+# 3. звуки и озвучка
 python3 src/audio/make_sfx.py
+python3 src/audio/make_vo.py   # из assets/vo/*.mp3 -> assets/sfx/vo-track.wav
 
 # 4. рендер
 cd src/video && ./sync-assets.sh && npm run render   # -> out/sakinah-test-20s.mp4
 ```
 
 Кадры для проверки (середина каждой сцены): `cd src/video && node stills.mjs` → `build/stills/`.
+
+## Озвучка (ElevenLabs, модель eleven_v4)
+
+| Время | Голос | Реплика |
+|---|---|---|
+| 0.25 | Kari — Айдана | Тойго үч күн калды! |
+| 2.08 | Жусуп Кыргыз — Азамат | Ресторан сурап жатат... канча стол коёбуз? (×1.12) |
+| 5.25 | Kari — Айдана | Ким келет? Ким келбейт? |
+| 8.15 | Svetlana — апа | Баарына чалдыңарбы?! |
+| 10.05 | Kari — Айдана | Токто... бир идея бар! (×1.08) |
+| 12.45 | Kari — Айдана | Онлайн чакыруу жөнөтөбүз — коноктор өздөрү белгилейт! |
+| 17.65 | Жусуп Кыргыз — диктор | Сакина. WhatsApp аркылуу жазыңыз! |
+
+Чтобы заменить реплику, положите новый mp3 в `assets/vo/<сцена>.mp3` и пересоберите `make_vo.py` и рендер.
+Без озвучки: `--props='{"vo":false}'`.
 
 ## Музыка
 

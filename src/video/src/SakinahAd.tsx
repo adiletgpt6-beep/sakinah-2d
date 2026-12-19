@@ -18,11 +18,13 @@ const CUTS = [
 export const adSchemaDefaults = {
   /** Музыка — отдельной дорожкой: положите файл в public/music/ и укажите имя (например "music/track.mp3"). */
   music: "" as string,
-  musicVolume: 0.35,
+  musicVolume: 0.25,
   sfx: true,
+  /** Озвучка ElevenLabs (assets/sfx/vo-track.wav, собирается src/audio/make_vo.py). */
+  vo: true,
 };
 
-export const SakinahAd: React.FC<typeof adSchemaDefaults> = ({ music, musicVolume, sfx }) => (
+export const SakinahAd: React.FC<typeof adSchemaDefaults> = ({ music, musicVolume, sfx, vo }) => (
   <AbsoluteFill style={{ background: "#000" }}>
     <style>{fontFace}</style>
     {CUTS.map(({ id, from, dur, C }) => (
@@ -37,7 +39,8 @@ export const SakinahAd: React.FC<typeof adSchemaDefaults> = ({ music, musicVolum
     {CUTS.filter((c) => c.sub).map((c) => (
       <Caption key={c.id} text={c.sub} from={c.from + 4} to={c.from + c.dur} />
     ))}
-    {sfx ? <Audio src={staticFile("sfx/sfx-track.wav")} /> : null}
+    {sfx ? <Audio src={staticFile("sfx/sfx-track.wav")} volume={vo ? 0.55 : 1} /> : null}
+    {vo ? <Audio src={staticFile("sfx/vo-track.wav")} /> : null}
     {music ? <Audio src={staticFile(music)} volume={musicVolume} /> : null}
   </AbsoluteFill>
 );
