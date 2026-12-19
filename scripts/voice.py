@@ -5,8 +5,10 @@
 Кэш: assets/voice/<id>.wav + .json (выравнивание символов, ключ кэша). Ключ = sha1(текст, модель, голос, параметры)."""
 import json, os, sys, hashlib, base64, urllib.request, wave, uuid
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-cast = json.load(open(f"{ROOT}/src/timeline/cast.json")); lines = json.load(open(f"{ROOT}/src/timeline/lines.json"))
-VD = f"{ROOT}/assets/voice"; os.makedirs(VD, exist_ok=True)
+V2 = os.environ.get("VSET", "v2") == "v2"   # VSET=v1 — реплики первой версии
+cast = json.load(open(f"{ROOT}/src/timeline/cast.json"))
+lines = json.load(open(f"{ROOT}/src/timeline/{'lines_v2.json' if V2 else 'lines.json'}"))
+VD = f"{ROOT}/assets/{'voice_v2' if V2 else 'voice'}"; os.makedirs(VD, exist_ok=True)
 def key(l):
     v = cast["voices"][l["spk"]]
     return hashlib.sha1(json.dumps([l.get("tts", l["text"]), cast["model_id"], v["voice_id"], v["settings"]], ensure_ascii=False).encode()).hexdigest()[:16]

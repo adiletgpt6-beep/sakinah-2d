@@ -11,3 +11,6 @@ __pycache__/
 # тяжёлые видео держим вне git (см. docs/production.md); в out/ коммитятся лёгкие файлы
 out/*.mp4
 out/stems/
+out/**/*.mp4
+out/v2/stems/
+out/v2/qa/*.mp4

@@ -1,0 +1,51 @@
+== out/v2/Sakinah-Day-Toy-KG-V2.mp4
+stream|codec_name=h264|profile=High|width=1080|height=1920|pix_fmt=yuv420p|color_space=bt709|color_transfer=bt709|color_primaries=bt709|r_frame_rate=24/1|avg_frame_rate=24/1|nb_frames=2376
+stream|codec_name=aac|profile=LC|sample_rate=48000|channels=2|r_frame_rate=0/0|avg_frame_rate=0/0|nb_frames=4642
+format|duration=99.000000
+moov до mdat (faststart): да
+полный декод, ошибок: 0
+== out/v2/Sakinah-Day-Toy-KG-V2_clean.mp4
+stream|codec_name=h264|profile=High|width=1080|height=1920|pix_fmt=yuv420p|color_space=bt709|color_transfer=bt709|color_primaries=bt709|r_frame_rate=24/1|avg_frame_rate=24/1|nb_frames=2376
+stream|codec_name=aac|profile=LC|sample_rate=48000|channels=2|r_frame_rate=0/0|avg_frame_rate=0/0|nb_frames=4642
+format|duration=99.000000
+moov до mdat (faststart): да
+полный декод, ошибок: 0
+== громкость (ebur128, true peak)
+[Parsed_ebur128_0 @ 0x56479c1c2580] Summary:
+
+  Integrated loudness:
+    I:         -14.0 LUFS
+    Threshold: -25.0 LUFS
+
+  Loudness range:
+    LRA:         8.3 LU
+    Threshold: -34.9 LUFS
+    LRA low:   -20.6 LUFS
+    LRA high:  -12.3 LUFS
+
+  True peak:
+== моно-свёртка
+    I:         -17.0 LUFS
+== корреляция L/R (aphasemeter, среднее)
+mean 0.837 min 0.308
+== чёрные кадры (blackdetect d≥0.1)
+нет
+== номер 996998083828
+out/v2/post-text-KG.txt: 2
+src/v2/edit.py: 3
+out/v2/Sakinah-Day-Toy-KG-V2.srt: 0
+PHONE_NUMBER +996 998 08 38 28 digits ok: True 996998083828
+WA demo text: 'Саламатсызбы! S1 «Роза багы» чакыруу шаблонуна буйрутма бергим келет.\nhttps://sakinah-s1.vercel.app/?lang=ky'
+нет %20/%0A: True
+card Роза багы /996998083828 | S1-текст: True | %20/%0A: False
+card Лимон конверт /996998083828 | S1-текст: False | %20/%0A: False
+== файлы QA
+total 6820
+drwxr-xr-x 2 root root    4096 Dec 19 02:16 .
+drwxr-xr-x 4 root root    4096 Dec 19 02:15 ..
+-rw-r--r-- 1 root root 1116525 Dec 19 02:10 alt-takes.mp3
+-rw-r--r-- 1 root root 1421372 Dec 19 02:16 ending-ig-to-whatsapp.mp4
+-rw-r--r-- 1 root root    1919 Dec 19 02:16 qa-report.txt
+-rw-r--r-- 1 root root 4427264 Dec 19 02:16 teaser-3-scenes.mp4
+  True peak:
+    Peak:       -1.3 dBFS
