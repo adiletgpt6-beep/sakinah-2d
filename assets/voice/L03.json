@@ -1,0 +1,61 @@
+{
+ "id": "L03",
+ "spk": "azamat",
+ "text": "Айгүл эжеге.",
+ "tts": "Айгүл эжеге.",
+ "key": "dcd2631872392e08",
+ "model_id": "eleven_v4",
+ "voice_id": "S87HaYymDP3SARzmBPgS",
+ "settings": {
+  "stability": 0.45,
+  "similarity_boost": 0.8,
+  "style": 0.3
+ },
+ "cost": "5",
+ "request_id": "hq189M34I5YtVFoWBKuL",
+ "duration": 1.36,
+ "alignment": {
+  "characters": [
+   "А",
+   "й",
+   "г",
+   "ү",
+   "л",
+   " ",
+   "э",
+   "ж",
+   "е",
+   "г",
+   "е",
+   "."
+  ],
+  "character_start_times_seconds": [
+   0.0,
+   0.16,
+   0.24,
+   0.28,
+   0.32,
+   0.48,
+   0.72,
+   0.8,
+   0.88,
+   0.96,
+   1.04,
+   1.36
+  ],
+  "character_end_times_seconds": [
+   0.16,
+   0.24,
+   0.28,
+   0.32,
+   0.48,
+   0.72,
+   0.8,
+   0.88,
+   0.96,
+   1.04,
+   1.36,
+   1.44
+  ]
+ }
+}

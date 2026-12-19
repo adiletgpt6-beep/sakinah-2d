@@ -1,0 +1,73 @@
+{
+ "id": "L15",
+ "spk": "azamat",
+ "text": "А Бакыт байкечи?",
+ "tts": "А Бакыт байкечи?",
+ "key": "c6d2e89d4ef8bb32",
+ "model_id": "eleven_v4",
+ "voice_id": "S87HaYymDP3SARzmBPgS",
+ "settings": {
+  "stability": 0.45,
+  "similarity_boost": 0.8,
+  "style": 0.3
+ },
+ "cost": "7",
+ "request_id": "LRBEHb6g1ok0n5A1NABs",
+ "duration": 1.28,
+ "alignment": {
+  "characters": [
+   "А",
+   " ",
+   "Б",
+   "а",
+   "к",
+   "ы",
+   "т",
+   " ",
+   "б",
+   "а",
+   "й",
+   "к",
+   "е",
+   "ч",
+   "и",
+   "?"
+  ],
+  "character_start_times_seconds": [
+   0.0,
+   0.16,
+   0.4,
+   0.48,
+   0.52,
+   0.56,
+   0.6,
+   0.64,
+   0.68,
+   0.72,
+   0.76,
+   0.8,
+   0.88,
+   0.96,
+   1.04,
+   1.12
+  ],
+  "character_end_times_seconds": [
+   0.16,
+   0.4,
+   0.48,
+   0.52,
+   0.56,
+   0.6,
+   0.64,
+   0.68,
+   0.72,
+   0.76,
+   0.8,
+   0.88,
+   0.96,
+   1.04,
+   1.12,
+   1.36
+  ]
+ }
+}

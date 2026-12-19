@@ -1,0 +1,11 @@
+{
+  "comment": "Голоса ElevenLabs (eleven_v4, ky). Все — созданные в аккаунте голоса (generated) либо библиотечный кыргызский голос; клонов реальных людей нет.",
+  "model_id": "eleven_v4",
+  "voices": {
+    "rest":     { "voice_id": "Bh9UAT9q8DXHyT4conoC", "name": "Жусуп Кыргыз (library)",    "settings": { "stability": 0.5, "similarity_boost": 0.8, "style": 0.15 } },
+    "aidana":   { "voice_id": "ITvbT5kmUFn1cyAH9V0U", "name": "KG-girl h1-1 (generated)",  "settings": { "stability": 0.45, "similarity_boost": 0.8, "style": 0.3 } },
+    "azamat":   { "voice_id": "S87HaYymDP3SARzmBPgS", "name": "BalaGo KG colleague (generated)", "settings": { "stability": 0.45, "similarity_boost": 0.8, "style": 0.3 } },
+    "aigul":    { "voice_id": "h6EyYcKbbWbAqs2IDjPs", "name": "BalaGo NB2 grandmother (generated)", "settings": { "stability": 0.45, "similarity_boost": 0.8, "style": 0.35 } },
+    "narrator": { "voice_id": "4YbRyZQGzRMFNw4Pz5QN", "name": "BalaGo KG narrator ul2d (generated)", "settings": { "stability": 0.55, "similarity_boost": 0.8, "style": 0.2 } }
+  }
+}

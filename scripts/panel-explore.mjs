@@ -1,0 +1,18 @@
+import { chromium } from "playwright";
+import { panelContext, PANEL, KEY, state } from "./panel-net.mjs";
+const out = process.argv[2];
+const b = await chromium.launch(); const ctx = await panelContext(b); const p = await ctx.newPage();
+await p.clock.setFixedTime(new Date("2026-11-28T19:44:00+06:00"));
+await p.addInitScript(([k, v]) => { if (!sessionStorage.getItem("seeded")) { localStorage.setItem(k, v); sessionStorage.setItem("seeded", "1"); } }, [KEY, state("A")]);
+await p.goto(`${PANEL}/preview?site=s1`, { waitUntil: "networkidle" });
+await p.screenshot({ path: `${out}/p01-inv.png`, fullPage: false });
+await p.getByRole("tab", { name: /Жооптор/ }).click(); await p.waitForTimeout(600);
+await p.screenshot({ path: `${out}/p02-resp-A.png` });
+await p.evaluate(([k, v]) => localStorage.setItem(k, v), [KEY, state("B")]);
+await p.getByRole("button", { name: "Жаңыртуу" }).click(); await p.waitForTimeout(800);
+await p.screenshot({ path: `${out}/p03-resp-B.png` });
+await p.getByRole("searchbox").fill("Бакыт"); await p.waitForTimeout(500); await p.screenshot({ path: `${out}/p04-search.png` });
+await p.evaluate(() => document.activeElement.blur()); await p.waitForTimeout(400); await p.getByRole("tab", { name: /Статистика/ }).click(); await p.waitForTimeout(600); await p.screenshot({ path: `${out}/p05-stats.png` });
+await p.getByRole("tab", { name: /Чакыруулар/ }).click(); await p.waitForTimeout(600);
+await p.screenshot({ path: `${out}/p06-inv.png` });
+await b.close();

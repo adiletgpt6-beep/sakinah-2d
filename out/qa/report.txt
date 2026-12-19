@@ -1,0 +1,38 @@
+== ffprobe out/Sakinah-Day-Toy-KG.mp4
+codec_name=h264
+profile=High
+width=1080
+height=1920
+pix_fmt=yuv420p
+color_space=bt709
+color_transfer=bt709
+color_primaries=bt709
+r_frame_rate=24/1
+avg_frame_rate=24/1
+bit_rate=3886599
+codec_name=aac
+profile=LC
+sample_rate=48000
+channels=2
+r_frame_rate=0/0
+avg_frame_rate=0/0
+bit_rate=264525
+duration=87.500000
+size=45464876
+== faststart (moov до mdat?)
+['ftyp', 'moov', 'free', 'mdat'] OK
+== loudness
+[Parsed_ebur128_0 @ 0x55614ff3f500] Summary:
+
+  Integrated loudness:
+    I:         -14.0 LUFS
+    Threshold: -24.3 LUFS
+
+  Loudness range:
+    LRA:         6.2 LU
+    Threshold: -34.3 LUFS
+    LRA low:   -18.1 LUFS
+    LRA high:  -11.9 LUFS
+
+  True peak:
+    Peak:       -1.3 dBFS

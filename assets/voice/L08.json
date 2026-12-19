@@ -1,0 +1,64 @@
+{
+ "id": "L08",
+ "spk": "narrator",
+ "text": "Бул — Сакина.",
+ "tts": "Бул — Сакина.",
+ "key": "e4e3c0126a54416f",
+ "model_id": "eleven_v4",
+ "voice_id": "4YbRyZQGzRMFNw4Pz5QN",
+ "settings": {
+  "stability": 0.55,
+  "similarity_boost": 0.8,
+  "style": 0.2
+ },
+ "cost": "6",
+ "request_id": "nVPiXUGYY11CyaGj6Pf4",
+ "duration": 1.6,
+ "alignment": {
+  "characters": [
+   "Б",
+   "у",
+   "л",
+   " ",
+   "—",
+   " ",
+   "С",
+   "а",
+   "к",
+   "и",
+   "н",
+   "а",
+   "."
+  ],
+  "character_start_times_seconds": [
+   0.0,
+   0.16,
+   0.24,
+   0.32,
+   0.64,
+   0.68,
+   0.72,
+   0.8,
+   0.88,
+   0.96,
+   1.067,
+   1.173,
+   1.28
+  ],
+  "character_end_times_seconds": [
+   0.16,
+   0.24,
+   0.32,
+   0.64,
+   0.68,
+   0.72,
+   0.8,
+   0.88,
+   0.96,
+   1.067,
+   1.173,
+   1.28,
+   1.6
+  ]
+ }
+}

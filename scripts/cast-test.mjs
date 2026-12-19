@@ -1,0 +1,13 @@
+import { chromium } from "playwright";
+import { isolate, personalUrl, fx } from "./s1-net.mjs";
+import { startCast } from "./cast.mjs";
+const dir = process.argv[2]; const dpr = Number(process.argv[3] || 3);
+const b = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", `--force-device-scale-factor=${dpr}`] });
+const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: dpr, isMobile: true, hasTouch: true, locale: "ky-KG", timezoneId: "Asia/Bishkek" });
+await isolate(ctx); const p = await ctx.newPage(); await p.clock.setFixedTime(new Date(fx.fixedTime));
+await p.goto(personalUrl("http://localhost:3101/"), { waitUntil: "load" }); await p.waitForTimeout(3000);
+const c = await startCast(p, dir, { maxWidth: 390 * dpr, maxHeight: 844 * dpr });
+await p.waitForTimeout(1000); await p.getByRole("button", { name: "Чакыруу баракчасын ачыңыз" }).tap();
+await p.waitForTimeout(9000); const fr = await c.stop(); await b.close();
+const ts = fr.map((f) => f.t); const d = ts.at(-1) - ts[0]; const gaps = ts.slice(1).map((t, i) => t - ts[i]);
+console.log("frames", fr.length, "dur", d.toFixed(2), "fps", (fr.length / d).toFixed(1), "max gap", Math.max(...gaps).toFixed(3));

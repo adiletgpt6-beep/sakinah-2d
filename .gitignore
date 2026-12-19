@@ -1,0 +1,13 @@
+node_modules/
+build/
+.env
+.env.*
+*.webm
+*Reference*.mp4
+__pycache__/
+*.pyc
+.cache/
+.playwright/
+# тяжёлые видео держим вне git (см. docs/production.md); в out/ коммитятся лёгкие файлы
+out/*.mp4
+out/stems/

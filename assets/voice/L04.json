@@ -1,0 +1,67 @@
+{
+ "id": "L04",
+ "spk": "aidana",
+ "text": "Мен чалгам го!",
+ "tts": "Мен чалгам го!",
+ "key": "36caa60df3f92f31",
+ "model_id": "eleven_v4",
+ "voice_id": "ITvbT5kmUFn1cyAH9V0U",
+ "settings": {
+  "stability": 0.45,
+  "similarity_boost": 0.8,
+  "style": 0.3
+ },
+ "cost": "6",
+ "request_id": "5iZaT1e3voFBTRb3umDl",
+ "duration": 1.44,
+ "alignment": {
+  "characters": [
+   "М",
+   "е",
+   "н",
+   " ",
+   "ч",
+   "а",
+   "л",
+   "г",
+   "а",
+   "м",
+   " ",
+   "г",
+   "о",
+   "!"
+  ],
+  "character_start_times_seconds": [
+   0.0,
+   0.16,
+   0.24,
+   0.32,
+   0.4,
+   0.48,
+   0.56,
+   0.64,
+   0.72,
+   0.8,
+   0.88,
+   1.04,
+   1.12,
+   1.2
+  ],
+  "character_end_times_seconds": [
+   0.16,
+   0.24,
+   0.32,
+   0.4,
+   0.48,
+   0.56,
+   0.64,
+   0.72,
+   0.8,
+   0.88,
+   1.04,
+   1.12,
+   1.2,
+   1.52
+  ]
+ }
+}
