@@ -14,3 +14,5 @@ out/stems/
 out/**/*.mp4
 out/v2/stems/
 out/v2/qa/*.mp4
+out/v3/stems/
+out/v3/qa/
